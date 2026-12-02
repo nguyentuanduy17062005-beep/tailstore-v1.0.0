@@ -1,40 +1,34 @@
 # Tailstore - Free Tailwind CSS eCommerce Template
-#### Preview
 
- - [Demo](https://themewagon.github.io/tailstore/)
+#### Preview
+- [Demo](https://themewagon.github.io/tailstore/)
 
 #### Download
- - [Download from ThemeWagon](https://themewagon.com/themes/tailstore/)
+- [Download from ThemeWagon](https://themewagon.com/themes/tailstore/)
 
 ## Getting Started
 
-1. Clone Repository
-```
+### 1. Clone Repository
+```bash
 git clone https://github.com/themewagon/tailstore.git
 ```
-2. Install Dependencies
-```
-npm i
-```
-3. Run the development server:
 
+### 2. Install Dependencies
+```bash
+npm install
+```
+
+### 3. Run Development Server
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-## Author 
-```
-Design and code is completely written by Maksim M and development team. 
-```
+## Author
+
+Design and code by Maksim M and development team.
 
 ## License
 
- - Design and Code is Copyright &copy; <a href="https://github.com/spacemadev" target="_blank">Maksim M</a>
- - Licensed cover under [MIT]
- - Distributed by <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+- Design and Code Copyright © [Maksim M](https://github.com/spacemadev)
+- Licensed under MIT.
+- Distributed by [ThemeWagon](https://themewagon.com).
